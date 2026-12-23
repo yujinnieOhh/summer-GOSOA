@@ -368,15 +368,15 @@ export const SONO_SCHEDULE_2627: GameSchedule[] = [
     "date": "261223",
     "opponentName": "가스공사",
     "opponentCity": "대구",
-    "sonoScore": 0,
-    "opponentScore": 0,
+    "sonoScore": 105,
+    "opponentScore": 99,
     "venue": "고양",
-    "resultIcon": "⏳",
+    "resultIcon": "🩵",
     "isHome": true,
     "homeTeamName": "소노",
     "awayTeamName": "가스공사",
-    "homeScore": 0,
-    "awayScore": 0
+    "homeScore": 105,
+    "awayScore": 99
   },
   {
     "date": "261225",
